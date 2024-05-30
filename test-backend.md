@@ -3,12 +3,10 @@
 
 стартовым файлом запуска будет по стандарту index.js. будет использоваться функцианально-реактивная архитектура. нам потребуется react, react-dom, а так же дополнительно но не по важности next-js и chakra-ui для начала работы. убедитесь что у вас стоит node и npm. установка:
 ```bash
-cd "путь_к_вашему_проекту"
-npm init
-npm install react
-npm install react-dom
-npx create-next-app@latest
-npm i @chakra-ui/react @emotion/react @emotion/styled framer-motion
+cd "путь_к_расположению_вашего_проекта"
+npx create-next-app@latest (выбираем yes только в ts, router и alias)
+cd "имя_проекта"
+npm install @chakra-ui/react @emotion/react @emotion/styled framer-motion
 ```
 
 настройте конфигурацию по потребности, лично мне хватает базовых настроек next-js, могу только вспомнить что в начале tsconfig.json стоит написать "// @ts-nocheck", так как vs-code часто некорректно определяет область видимости. я все же использую архитектуру немного иначе от стандартной:
